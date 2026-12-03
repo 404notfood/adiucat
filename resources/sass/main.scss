@@ -1,0 +1,53 @@
+.circle-menu{
+    text-align: center;
+    margin-bottom: 32px;
+    cursor: pointer;
+    font-family: "Inter", sans-serif;
+    .circle-menu-icon{
+        text-align: center;
+        color: #FFF;
+        background: #00A9DE;
+        width: 80px;
+        height: 80px;
+        border-radius: 50%;
+        padding-top: 20px;
+        padding-bottom: 20px;
+        margin-bottom: 8px;
+    }
+    .circle-menu-text{
+        font-weight: 600;
+        color: #4e555b;
+        font-size: 12px;
+    }
+}
+
+.level-div {
+    border-radius: 10px;
+    border: 1px solid #ccc !important;
+    margin: 8px 5%;
+    text-align: center;
+    padding: 48px 24px;
+    font-size: 2rem;
+    width: auto;
+    background: #FFF;
+}
+
+.level-div a {
+    background: #FFF;
+}
+
+.level-div .title {
+    font-weight: 500;
+    font-size: 1.8rem;
+}
+
+.modal-dialog-bottom{
+    position: absolute;
+    bottom: 0;
+    left: auto;
+    right: auto;
+}
+
+//body {
+//    font-family: "Inter", sans-serif;
+//}

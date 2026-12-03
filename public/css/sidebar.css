@@ -1,0 +1,122 @@
+.sidebar-wrapper .menu-icon{
+    margin-top: 24px;
+    cursor: pointer;
+}
+
+.sidebar-wrapper .close-icon , .sidebar-wrapper-mobile .menu-icon{
+    width: 29px;
+    height: 29px;
+    margin: 24px 4px 0 0;
+    object-fit: contain;
+    position: absolute;
+    cursor: pointer;
+    transition: 0;
+}
+
+.sidebar-wrapper-mobile .close-icon, .sidebar-wrapper-mobile .menu-icon{
+    position: relative;
+    margin: 0 0 8px;
+}
+
+.sidebar-wrapper-mobile .menu-icon{
+    color: #74c6cf;
+}
+
+.sidebar-wrapper {
+    background-color: #74c6cf;
+    min-height: 100vh;
+    padding: 0 48px 0 24px;
+    display: flex;
+    transition: 200ms;
+}
+
+.sidebar-wrapper-mobile {
+    width: 100%;
+    justify-content: center;
+    position: absolute;
+    z-index: 9;
+}
+
+.sidebar-wrapper.sidebar-wrapper-collapsed {
+    padding: 16px 0 16px 16px;
+    background-color: #FFF;
+    align-items: flex-start;
+}
+
+.sidebar-wrapper-mobile.sidebar-wrapper-collapsed {
+    z-index: 0;
+}
+
+.sidebar-wrapper-mobile .iconmonstr-user-1 {
+    margin: auto;
+}
+
+.sidebar-wrapper-collapsed.sidebar-wrapper-mobile{
+    min-height: auto;
+    position: relative;
+}
+
+.sidebar-wrapper.sidebar-wrapper-collapsed .close-icon,
+.sidebar-wrapper.sidebar-wrapper-collapsed .icon-wrapper,
+.sidebar-wrapper .menu-icon,
+.sidebar-wrapper #menu-icon-wrapper,
+.sidebar-wrapper.sidebar-wrapper-collapsed #close-icon-wrapper,
+.sidebar-wrapper-mobile.sidebar-wrapper-collapsed #user-info
+{
+    display: none !important;
+}
+
+.sidebar-wrapper.sidebar-wrapper-collapsed .menu-icon{
+    display: inline-block  !important;
+}
+
+.sidebar-wrapper.sidebar-wrapper-collapsed #menu-icon-wrapper {
+    display: flex !important;
+}
+
+.sidebar-wrapper a:nth-of-type(1){
+    margin-top: 150px;
+}
+
+.sidebar-wrapper .icon-wrapper {
+    display: block;
+    position: relative;
+    width: 70px;
+    height: 70px;
+    margin: 64px auto 0;
+    cursor: pointer;
+    text-decoration: none;
+}
+
+.sidebar-wrapper-mobile a:nth-of-type(1) {
+    margin-top: 72px;
+}
+
+.sidebar-wrapper .icon-wrapper .icon{
+    width: 52px;
+    height: 52px;
+    margin: auto;
+    object-fit: contain;
+    display: block;
+}
+
+.sidebar-wrapper .icon-wrapper .icon-label {
+    height: 23px;
+    margin: auto;
+    font-family: Poppins;
+    font-size: 16px;
+    font-weight: bold;
+    letter-spacing: 0px;
+    color: #333333;
+    display: block;
+    text-align: center;
+}
+
+.sidebar-wrapper .icon-wrapper .info-icon{
+    width: 40px;
+    height: 40px;
+    position: absolute;
+    top: -16px;
+    left: 0px;
+    object-fit: contain;
+}

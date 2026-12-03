@@ -1,0 +1,40 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="134" height="40" viewBox="0 0 134 40">
+    <defs>
+        <filter id="zqcku0h6sa">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.454902 0 0 0 0 0.776471 0 0 0 0 0.811765 0 0 0 1.000000 0"/>
+        </filter>
+        <filter id="6emp2nvuib">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.847000 0 0 0 0 0.847000 0 0 0 0 0.847000 0 0 0 1.000000 0"/>
+        </filter>
+        <filter id="bt60kukg6c">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.847000 0 0 0 0 0.847000 0 0 0 0 0.847000 0 0 0 1.000000 0"/>
+        </filter>
+        <filter id="2vp0uul7ld">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.200000 0 0 0 0 0.200000 0 0 0 0 0.200000 0 0 0 1.000000 0"/>
+        </filter>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <g>
+            <g transform="translate(-553 -774) translate(553.5 774)">
+                <rect width="133" height="40" fill="#E6E6ED" rx="5"/>
+                <g filter="url(#zqcku0h6sa)">
+                    <g>
+                        <g filter="url(#6emp2nvuib)" transform="translate(46.296 8.8)">
+                            <path fill="#000" fill-rule="nonzero" d="M1.606 12.8H0v-1.6h1.606v1.6zm35.324-1.6h-1.606v1.6h1.606v-1.6zM4.817 9.6H3.21v4.8h1.606V9.6zm28.901 0h-1.605v4.8h1.605V9.6zm-22.479 0H9.634v4.8h1.605V9.6zM27.296 8H25.69v8h1.606V8zM8.028 8H6.423v8h1.605V8zm22.479-1.6h-1.606v11.2h1.606V6.4zm-16.056 0h-1.606v11.2h1.606V6.4zm3.211-3.2h-1.606v16h1.606v-16zm6.423 0h-1.606v16h1.606v-16zM20.873 0h-1.605v22.4h1.605V0z"/>
+                        </g>
+                        <g filter="url(#bt60kukg6c)" transform="translate(46.296 8.8)">
+                            <g>
+                                <path fill="#000" fill-rule="nonzero" d="M1.606 12.8H0v-1.6h1.606v1.6zm35.324-1.6h-1.606v1.6h1.606v-1.6zM4.817 9.6H3.21v4.8h1.606V9.6zm28.901 0h-1.605v4.8h1.605V9.6zm-22.479 0H9.634v4.8h1.605V9.6zM27.296 8H25.69v8h1.606V8zM8.028 8H6.423v8h1.605V8zm22.479-1.6h-1.606v11.2h1.606V6.4zm-16.056 0h-1.606v11.2h1.606V6.4zm3.211-3.2h-1.606v16h1.606v-16zm6.423 0h-1.606v16h1.606v-16zM20.873 0h-1.605v22.4h1.605V0z" transform="translate(35.324)"/>
+                            </g>
+                        </g>
+                    </g>
+                </g>
+                <g filter="url(#2vp0uul7ld)">
+                    <g>
+                        <path fill="#000" fill-rule="nonzero" d="M13.514 2.244c6.21 0 11.262 5.035 11.262 11.223 0 6.188-5.052 11.222-11.262 11.222-6.21 0-11.262-5.034-11.262-11.222S7.304 2.244 13.514 2.244zm0-2.244C6.051 0 0 6.03 0 13.467s6.05 13.466 13.514 13.466c7.463 0 13.514-6.03 13.514-13.466C27.028 6.03 20.978 0 13.514 0zm-3.378 19.078V7.856L20.27 13.63l-10.135 5.447z" transform="translate(9.901 6.4)"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

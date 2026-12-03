@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg width="24px" height="24px" viewBox="0 0 24 24" version="1.1" xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink">
+    <title>3C3E0888-A1AB-4DE4-870C-1C048F75C795</title>
+    <defs>
+        <filter id="filter-1">
+            <feColorMatrix in="SourceGraphic" type="matrix" values="0 0 0 0 1.000000 0 0 0 0 1.000000 0 0 0 0 1.000000 0 0 0 1.000000 0"></feColorMatrix>
+        </filter>
+    </defs>
+    <g id="Page-1" stroke="none" stroke-width="1" fill="none" fill-rule="evenodd">
+        <g id="iconmonstr-user-1" transform="translate(-1106.000000, -26.000000)" filter="url(#filter-1)">
+            <g transform="translate(1106.000000, 26.000000)">
+                <path d="M20.822,18.096 C17.383,17.302 14.182,16.606 15.732,13.678 C20.452,4.766 16.983,0 12,0 C6.918,0 3.536,4.949 8.268,13.678 C9.865,16.623 6.543,17.319 3.178,18.096 C0.105,18.806 -0.01,20.332 8.8839526e-16,23 L0.004,24 L23.994,24 L23.998,23.031 C24.01,20.343 23.906,18.809 20.822,18.096 Z" id="Path" fill="#000000" fill-rule="nonzero"></path>
+            </g>
+        </g>
+    </g>
+</svg>

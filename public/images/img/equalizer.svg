@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="270" height="84" viewBox="0 0 270 84">
+    <defs>
+        <filter id="gmmggsi60a">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.454902 0 0 0 0 0.776471 0 0 0 0 0.811765 0 0 0 1.000000 0"/>
+        </filter>
+        <filter id="ntjcg9tmhb">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.847000 0 0 0 0 0.847000 0 0 0 0 0.847000 0 0 0 1.000000 0"/>
+        </filter>
+        <filter id="r3jflkk4jc">
+            <feColorMatrix in="SourceGraphic" values="0 0 0 0 0.847000 0 0 0 0 0.847000 0 0 0 0 0.847000 0 0 0 1.000000 0"/>
+        </filter>
+    </defs>
+    <g fill="none" fill-rule="evenodd">
+        <g filter="url(#gmmggsi60a)" transform="translate(-565.000000, -341.000000)">
+            <g>
+                <g filter="url(#ntjcg9tmhb)" transform="translate(565.000000, 341.000000)">
+                    <path fill="#000" fill-rule="nonzero" d="M6 48H0v-6h6v6zm132-6h-6v6h6v-6zM18 36h-6v18h6V36zm108 0h-6v18h6V36zm-84 0h-6v18h6V36zm60-6h-6v30h6V30zm-72 0h-6v30h6V30zm84-6h-6v42h6V24zm-60 0h-6v42h6V24zm12-12h-6v60h6V12zm24 0h-6v60h6V12zM78 0h-6v84h6V0z"/>
+                </g>
+                <g filter="url(#r3jflkk4jc)" transform="translate(565.000000, 341.000000)">
+                    <g>
+                        <path fill="#000" fill-rule="nonzero" d="M6 48H0v-6h6v6zm132-6h-6v6h6v-6zM18 36h-6v18h6V36zm108 0h-6v18h6V36zm-84 0h-6v18h6V36zm60-6h-6v30h6V30zm-72 0h-6v30h6V30zm84-6h-6v42h6V24zm-60 0h-6v42h6V24zm12-12h-6v60h6V12zm24 0h-6v60h6V12zM78 0h-6v84h6V0z" transform="translate(132.000000, 0.000000)"/>
+                    </g>
+                </g>
+            </g>
+        </g>
+    </g>
+</svg>

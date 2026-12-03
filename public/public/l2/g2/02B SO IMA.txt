@@ -1,0 +1,38 @@
+02B SO IMA
+
+01
+Fa calor! = il fait chaud
+imatge que evoca la calor / imatge que evoca el fred 
+02
+Tinc fred! = j'ai froid
+imatge que evoca el fred / imatge que evoca la calor
+03
+Avui fa sol. = il fait soleil
+temps assolellat / temps plujós 
+04
+Avui plou. = il pleut
+temps plujós / temps assolellat 
+05
+Tinc gana! = j'ai faim
+algú a taula o obrint la nevera ... (amb bafarada?) / algú netejant 
+06
+Un kilo de pomes, sisplau. = un kg de pommes svp
+algú comprant pomes / algú comprant un bitllet
+07
+Dos bitllets, sisplau. = deux tickets svp
+algú comprant bitllets de vaixell / algú comprant pomes 
+08
+Un cafè i un suc de taronja sisplau. = un café et un jus
+un client de bar / un cambrer 
+09
+Puc pagar amb targeta? = je peux payer par carte
+un client mostrant la targeta / algú demana l'hora 
+10
+Quina hora és ? = quelle heure est-il
+algú que demana l'hora / un client mostrant la targeta 
+11
+M'encanta la pluja! =j'adore la pluie
+persona contenta amb pluja / persona amagant-se de la pluja 
+12
+No m'agrada gens la pluja! = je n'aime pas du tout la pluie
+persona amagant-se de la pluja / persona contenta amb pluja 
